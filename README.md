@@ -4,7 +4,7 @@
 
 **[⬇ Скачать последнюю версию](../../releases/latest)** (файл `Stryxel-Setup.exe`)
 
-![Главное окно](screenshot.png)
+![Главное окно](assets/main-window.png)
 
 ## Возможности
 
